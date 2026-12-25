@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="nl">
+
+<head>
+  <title>Portfolio Mels</title>
+  <link rel="icon" href="img/favicon.png">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Instrument+Sans:wght@400;600&display=block"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <nav class="nav" aria-label="Hoofdmenu"><a href="index.html">Home</a><a href="projecten.html">Projecten</a><a
+      href="over-mij.html">Over mij</a><a class="mail" href="mailto:melsbov@gmail.com">Mail</a></nav>
+  <main>
+    <section class="hero">
+      <div class="stage">
+        <div class="shape s1" data-d="30"></div>
+        <div class="shape s2" data-d="-24"></div>
+        <div class="shape s3" data-d="44"></div>
+        <div class="shape s4" data-d="-44"></div>
+        <!-- Portret: img/portret.jpg. Heb je een PNG zonder achtergrond? Voeg class "cutout" toe aan de figure. -->
+        <figure class="face" data-d="-12"><img src="img/Profiel.jpg" alt="Portret van Mels" onerror="this.remove()">
+        </figure>
+        <p class="hi" data-d="8">Hey, ik ben</p>
+        <h1 data-d="14">Mels</h1>
+      </div>
+      <div class="hero-row">
+        <div><!-- <span class="status">Andere tekst</span> -->
+          <p>Interactie ontwerper van digitale ervaringen waar vorm en gebruik samenkomen.</p>
+        </div>
+        <div>
+          <a class="btn" href="over-mij.html" data-title="Over mij">Meer over mij</a>
+          <a class="btn geel" href="projecten.html" data-title="Projecten">Bekijk mijn projecten</a>
+        </div>
+      </div>
+    </section>
+    <section class="wrap">
+      <h2>Uitgelicht</h2>
+      <div class="cards">
+        <a class="card" href="afstudeerproject.html" data-title="Afstudeerproject">
+          <div class="ph" style="--h:250"><span></span><img src="img/ThumbnailHRVHRR.jpg" alt=""
+              onerror="this.remove()"></div>
+          <h3>Afstudeerproject</h3>
+          <p>UI & Interaction design, 2026</p>
+        </a>
+        <a class="card" href="halloamsterdam.html" data-title="Hallo Amsterdam">
+          <div class="ph" style="--h:20"><span></span><img src="img/ThumbnailHA.jpg" alt=""
+              onerror="this.remove()"></div>
+          <h3>Hallo Amsterdam</h3>
+          <p>UI & Interaction design, 2026</p>
+        </a>
+        <a class="card" href="ijsbrekers.html" data-title="IJsbrekers">
+          <div class="ph" style="--h:200"><span></span><img src="img/ThumbnailIJS.jpg" alt=""
+              onerror="this.remove()"></div>
+          <h3>IJsbrekers</h3>
+          <p>Allround design, 2025</p>
+        </a>
+        <a class="card sm more" href="projecten.html" data-title="Projecten">
+          <div class="ph"><strong>Nog meer projecten</strong><i>→</i></div>
+          <h3>Alle projecten</h3>
+          <p>Bekijk alle projecten</p>
+        </a>
+      </div>
+    </section>
+    <section class="band on-navy">
+      <div>
+        <h2>Benieuwd naar de persoon achter de projecten?</h2><a class="btn" href="over-mij.html"
+          data-title="Over mij">Meer over mij</a>
+      </div>
+      <div class="ph"><span></span><img src="img/foto1.jpg" alt="" onerror="this.remove()"></div>
+    </section>
+  </main>
+  <footer>
+    <p>Mels van den Bovenkamp</p><a class="big" href="mailto:melsbov@gmail.com">melsbov@gmail.com</a>
+    <p class="flinks"><a href="https://www.linkedin.com/in/jouwnaam" target="_blank" rel="noopener">LinkedIn</a><!--  --></p><small>Mels, Interaction designer.</small>
+  </footer>
+  <div class="wipe" aria-hidden="true"><span>Home</span></div>
+</body>
+
+</html>
